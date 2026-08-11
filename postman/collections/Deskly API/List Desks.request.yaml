@@ -1,0 +1,7 @@
+$kind: http-request
+name: List Desks
+url: http://localhost:4000/desks
+method: GET
+headers:
+  X-API-Key: demo-key
+order: 4404999539243508
